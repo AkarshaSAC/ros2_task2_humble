@@ -1,0 +1,31 @@
+[1.640s] Invoking command in 'C:\dev\ros2_humble_ws\src\my_talker_listener': PIXI_PROMPT=(ros2_humble_ws) PYTHONPATH=C:\dev\ros2_humble_ws\build\my_talker_listener\prefix_override;C:\dev\ros2_humble_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\dev\ros2_humble_ws\install\my_talker_listener\Lib\site-packages;%PYTHONPATH% C:\dev\ros2_humble_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ..\..\build\my_talker_listener build --build-base C:\dev\ros2_humble_ws\build\my_talker_listener\build install --record C:\dev\ros2_humble_ws\build\my_talker_listener\install.log --single-version-externally-managed install_data
+[1.937s] C:\dev\ros2_humble_ws\.pixi\envs\default\Lib\site-packages\setuptools\_distutils\dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.937s]   warnings.warn(msg)
+[2.078s] running egg_info
+[2.109s] writing ..\..\build\my_talker_listener\my_talker_listener.egg-info\PKG-INFO
+[2.109s] writing dependency_links to ..\..\build\my_talker_listener\my_talker_listener.egg-info\dependency_links.txt
+[2.109s] writing entry points to ..\..\build\my_talker_listener\my_talker_listener.egg-info\entry_points.txt
+[2.109s] writing requirements to ..\..\build\my_talker_listener\my_talker_listener.egg-info\requires.txt
+[2.109s] writing top-level names to ..\..\build\my_talker_listener\my_talker_listener.egg-info\top_level.txt
+[2.156s] reading manifest file '..\..\build\my_talker_listener\my_talker_listener.egg-info\SOURCES.txt'
+[2.156s] writing manifest file '..\..\build\my_talker_listener\my_talker_listener.egg-info\SOURCES.txt'
+[2.156s] running build
+[2.156s] running build_py
+[2.156s] copying my_talker_listener\listener.py -> C:\dev\ros2_humble_ws\build\my_talker_listener\build\lib\my_talker_listener
+[2.156s] copying my_talker_listener\talker.py -> C:\dev\ros2_humble_ws\build\my_talker_listener\build\lib\my_talker_listener
+[2.156s] copying my_talker_listener\__init__.py -> C:\dev\ros2_humble_ws\build\my_talker_listener\build\lib\my_talker_listener
+[2.156s] running install
+[2.156s] running install_lib
+[2.187s] running install_data
+[2.187s] copying resource\my_talker_listener -> C:\dev\ros2_humble_ws\install\my_talker_listener\share\ament_index\resource_index\packages
+[2.187s] copying package.xml -> C:\dev\ros2_humble_ws\install\my_talker_listener\share\my_talker_listener
+[2.203s] running install_egg_info
+[2.219s] removing 'C:\dev\ros2_humble_ws\install\my_talker_listener\Lib\site-packages\my_talker_listener-0.0.0-py3.11.egg-info' (and everything under it)
+[2.234s] Copying ..\..\build\my_talker_listener\my_talker_listener.egg-info to C:\dev\ros2_humble_ws\install\my_talker_listener\Lib\site-packages\my_talker_listener-0.0.0-py3.11.egg-info
+[2.234s] running install_scripts
+[2.437s] Installing listener-script.py script to C:\dev\ros2_humble_ws\install\my_talker_listener\lib\my_talker_listener
+[2.437s] Installing listener.exe script to C:\dev\ros2_humble_ws\install\my_talker_listener\lib\my_talker_listener
+[2.437s] Installing talker-script.py script to C:\dev\ros2_humble_ws\install\my_talker_listener\lib\my_talker_listener
+[2.437s] Installing talker.exe script to C:\dev\ros2_humble_ws\install\my_talker_listener\lib\my_talker_listener
+[2.437s] writing list of installed files to 'C:\dev\ros2_humble_ws\build\my_talker_listener\install.log'
+[2.469s] Invoked command in 'C:\dev\ros2_humble_ws\src\my_talker_listener' returned '0': PIXI_PROMPT=(ros2_humble_ws) PYTHONPATH=C:\dev\ros2_humble_ws\build\my_talker_listener\prefix_override;C:\dev\ros2_humble_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\dev\ros2_humble_ws\install\my_talker_listener\Lib\site-packages;%PYTHONPATH% C:\dev\ros2_humble_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ..\..\build\my_talker_listener build --build-base C:\dev\ros2_humble_ws\build\my_talker_listener\build install --record C:\dev\ros2_humble_ws\build\my_talker_listener\install.log --single-version-externally-managed install_data
